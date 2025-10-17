@@ -4,7 +4,6 @@ package com.restapiIntern.Intern.Entity;
 import java.util.ArrayList;
 import java.util.List;
 
-// Employees is a container/wrapper class for the list of employees
 public class Employees {
 
     private List<Employee> employeeList;
@@ -13,12 +12,12 @@ public class Employees {
         this.employeeList = new ArrayList<>();
     }
 
-    // Getter function (as required)
+    // Getter function
     public List<Employee> getEmployeeList() {
         return employeeList;
     }
 
-    // Setter function (as required)
+    // Setter function
     public void setEmployeeList(List<Employee> employeeList) {
         this.employeeList = employeeList;
     }
